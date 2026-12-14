@@ -46,34 +46,29 @@ OOP/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   cd your-repo-name
+   git clone https://github.com/Hxzz1/Physical-Rehabilitation-Equipment-System.git
+   cd Physical-Rehabilitation-Equipment-System
    ```
 
 2. **Compile the Java source files:**
    ```bash
-   javac OOP/*.java
+   javac *.java
    ```
 
 3. **Run the application:**
    ```bash
-   java OOP.MaintenanceSystem
+   java Dashboard
    ```
    *(Note: Ensure you run the command from the root directory containing the `OOP` folder.)*
 
 ## 💻 Usage
-Upon launching `MaintenanceSystem`, use the interactive dashboard menu to:
+Upon launching `Dashboard`, use the interactive dashboard menu to:
 1. Log new maintenance `WorkOrder` tickets.
 2. Assign tasks to internal staff or external contractors linked via `VendorContract`.
 3. Audit facility status and export or view a `complianceReport`.
 
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome!
-1. Fork the project.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
