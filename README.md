@@ -72,3 +72,4 @@ Contributions, issues, and feature requests are welcome!
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
+This project was developed for academic purposes. Feel free to reference or modify it for learning.
